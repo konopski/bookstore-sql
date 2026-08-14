@@ -4,3 +4,9 @@
 *.jar
 *.war
 *.ear
+
+# Build & runtime
+/target/
+/data/
+/.h2.server.properties
+/.settings/
