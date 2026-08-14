@@ -14,7 +14,7 @@ fi
 
 if (( needs_build )); then
     echo ">> building..."
-    mvn -q -DskipTests package
+    ./mvnw -q -DskipTests package
 fi
 
 URL="http://localhost:8080/h2-console"
